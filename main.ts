@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "BTC $46,250 Friday, Dec 18: FBTC took $606.1M while all spot ETFs netted $570.9M, then Friday lost $197.2M—one buyer, already leaving.";
+  "BTC $46,250 Friday, Dec 18: FBTC netted $606.1M in a $570.9M spot-ETF week, yet shed $121.4M last Friday—the bid never broadened.";
 
 // Gate: 1-160 UTF-8 characters, not only white space.
 if (line.trim().length === 0 || [...line].length > 160) {
